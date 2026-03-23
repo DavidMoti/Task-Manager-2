@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task Manager App</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <header>
+      <div>
+        <span class="badge">Task Manager App</span>
+        <h1>Personal Productivity Board</h1>
+        <p>Organize your tasks. Control your time.</p>
+      </div>
+      <button id="clearAll">Clear All</button>
+    </header>
+
+    <section class="task-input">
+      <input type="text" id="taskTitle" placeholder="Task title">
+      <input type="date" id="taskDate">
+      <select id="taskPriority">
+        <option value="low">Low Priority</option>
+        <option value="medium">Medium Priority</option>
+        <option value="high">High Priority</option>
+      </select>
+      <button id="addTask">Add Task</button>
+    </section>
+
+    <section class="filters">
+      <button data-filter="all" class="active">All</button>
+      <button data-filter="active">Active</button>
+      <button data-filter="completed">Completed</button>
+    </section>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
